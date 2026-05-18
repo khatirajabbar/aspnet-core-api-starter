@@ -1,0 +1,6 @@
+@firstapi_HostAddress = http://localhost:5057
+
+GET {{firstapi_HostAddress}}
+Accept: application/json
+
+###
